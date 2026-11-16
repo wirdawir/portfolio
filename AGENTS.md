@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Keep the academic website shell shared through `src/components/academic-site.tsx` while each content route supplies its own title and metadata, so navigation stays consistent and pages remain individually shareable.
