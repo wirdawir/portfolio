@@ -23,22 +23,38 @@ export function AcademicSite({
           W. Wirdiyana
         </Link>
         <nav className="academic-nav" aria-label="Main navigation">
-          <Link to="/" activeProps={{ "aria-current": "page" }}>
+          <Link to="/" activeOptions={{ exact: true }} activeProps={{ "aria-current": "page" }}>
             Home
           </Link>
-          <Link to="/research" activeProps={{ "aria-current": "page" }}>
+          <Link
+            to="/research"
+            activeOptions={{ exact: true }}
+            activeProps={{ "aria-current": "page" }}
+          >
             Research
           </Link>
-          <Link to="/applied-research" activeProps={{ "aria-current": "page" }}>
+          <Link
+            to="/applied-research"
+            activeOptions={{ exact: true }}
+            activeProps={{ "aria-current": "page" }}
+          >
             Applied Research
           </Link>
-          <Link to="/writing-talks" activeProps={{ "aria-current": "page" }}>
+          <Link
+            to="/writing-talks"
+            activeOptions={{ exact: true }}
+            activeProps={{ "aria-current": "page" }}
+          >
             Writing &amp; Talks
           </Link>
-          <Link to="/about" activeProps={{ "aria-current": "page" }}>
+          <Link to="/about" activeOptions={{ exact: true }} activeProps={{ "aria-current": "page" }}>
             About
           </Link>
-          <Link to="/contact" activeProps={{ "aria-current": "page" }}>
+          <Link
+            to="/contact"
+            activeOptions={{ exact: true }}
+            activeProps={{ "aria-current": "page" }}
+          >
             Contact
           </Link>
         </nav>
