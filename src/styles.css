@@ -37,6 +37,8 @@
   --radius-2xl: calc(var(--radius) + 8px);
   --radius-3xl: calc(var(--radius) + 12px);
   --radius-4xl: calc(var(--radius) + 16px);
+  --font-reading: "Newsreader", Georgia, serif;
+  --font-interface: "Inter", sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -70,29 +72,31 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-link-hover: var(--link-hover);
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
+  --radius: 0.25rem;
+  --background: oklch(0.985 0.0041 91.45);
+  --foreground: oklch(0.2264 0 89.88);
+  --card: oklch(0.985 0.0041 91.45);
+  --card-foreground: oklch(0.2264 0 89.88);
+  --popover: oklch(0.985 0.0041 91.45);
+  --popover-foreground: oklch(0.2264 0 89.88);
   --primary: oklch(0.208 0.042 265.755);
   --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
+  --secondary: oklch(0.9101 0.01 87.47);
   --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
+  --muted: oklch(0.9101 0.01 87.47);
+  --muted-foreground: oklch(0.4712 0 89.88);
+  --accent: oklch(0.9101 0.01 87.47);
   --accent-foreground: oklch(0.208 0.042 265.755);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
+  --border: oklch(0.9101 0.01 87.47);
+  --input: oklch(0.9101 0.01 87.47);
   --ring: oklch(0.704 0.04 256.788);
+  --link-hover: oklch(0.4133 0.1062 13.44);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -151,5 +155,230 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-reading);
+    font-size: 18px;
+    line-height: 1.65;
+  }
+}
+
+.academic-site {
+  width: min(100% - 2.5rem, 45rem);
+  min-height: 100vh;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.academic-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5rem;
+  padding-block: 2rem 1.75rem;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-interface);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.academic-wordmark {
+  flex: 0 0 auto;
+  font-weight: 600;
+}
+
+.academic-nav,
+.academic-footer-links,
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 0.9rem;
+  row-gap: 0.45rem;
+}
+
+.academic-nav {
+  justify-content: flex-end;
+}
+
+.academic-site a {
+  color: var(--foreground);
+  text-decoration-line: underline;
+  text-decoration-color: var(--muted-foreground);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 160ms ease;
+}
+
+.academic-site a:hover,
+.academic-site a:focus-visible,
+.academic-nav a[aria-current="page"] {
+  color: var(--link-hover);
+}
+
+.academic-main {
+  flex: 1;
+  padding-block: 2.5rem 4rem;
+}
+
+.academic-main h1,
+.academic-main h2 {
+  margin: 0;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.academic-main h1 {
+  font-size: 32px;
+}
+
+.academic-main h2 {
+  margin-bottom: 0.9rem;
+  font-size: 22px;
+}
+
+.academic-main p {
+  margin: 0 0 1rem;
+}
+
+.academic-section {
+  margin-top: 2.75rem;
+}
+
+.academic-section p:last-child {
+  margin-bottom: 0;
+}
+
+.academic-intro {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  align-items: start;
+  gap: 1.5rem;
+}
+
+.portrait-placeholder {
+  width: 120px;
+  height: 150px;
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+  background: var(--secondary);
+  color: var(--muted-foreground);
+  font-family: var(--font-interface);
+  font-size: 13px;
+}
+
+.intro-details h1 {
+  margin-bottom: 0.5rem;
+}
+
+.academic-tagline,
+.writing-venue {
+  color: var(--muted-foreground);
+}
+
+.academic-tagline {
+  margin-bottom: 0.75rem !important;
+  font-family: var(--font-interface);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.profile-links {
+  font-family: var(--font-interface);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.profile-link-placeholder {
+  color: var(--muted-foreground);
+  text-decoration: underline dotted var(--border);
+  text-underline-offset: 3px;
+}
+
+.academic-bio {
+  margin-top: 1.6rem !important;
+}
+
+.academic-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.academic-list li {
+  padding-left: 0.15rem;
+  margin-bottom: 0.6rem;
+}
+
+.writing-venue {
+  font-size: 0.9em;
+}
+
+.academic-breadcrumb {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+  color: var(--muted-foreground);
+  font-family: var(--font-interface);
+  font-size: 13px;
+}
+
+.placeholder-page {
+  min-height: 55vh;
+}
+
+.academic-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  padding-block: 1.25rem 2rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted-foreground);
+  font-family: var(--font-interface);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.academic-footer a {
+  color: var(--muted-foreground);
+}
+
+@media (max-width: 620px) {
+  .academic-site {
+    width: min(100% - 2rem, 45rem);
+  }
+
+  .academic-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+    padding-block: 1.5rem;
+  }
+
+  .academic-nav {
+    justify-content: flex-start;
+    column-gap: 0.8rem;
+  }
+
+  .academic-main {
+    padding-block: 2rem 3rem;
+  }
+
+  .academic-intro {
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .portrait-placeholder {
+    width: 96px;
+    height: 120px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .academic-site a {
+    transition: none;
   }
 }
