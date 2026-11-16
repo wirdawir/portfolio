@@ -10,33 +10,102 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AppliedResearchRouteImport } from './routes/applied-research'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ResearchRouteImport } from './routes/research'
+import { Route as WritingTalksRouteImport } from './routes/writing-talks'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppliedResearchRoute = AppliedResearchRouteImport.update({
+  id: '/applied-research',
+  path: '/applied-research',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResearchRoute = ResearchRouteImport.update({
+  id: '/research',
+  path: '/research',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WritingTalksRoute = WritingTalksRouteImport.update({
+  id: '/writing-talks',
+  path: '/writing-talks',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/applied-research': typeof AppliedResearchRoute
+  '/contact': typeof ContactRoute
+  '/research': typeof ResearchRoute
+  '/writing-talks': typeof WritingTalksRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/applied-research': typeof AppliedResearchRoute
+  '/contact': typeof ContactRoute
+  '/research': typeof ResearchRoute
+  '/writing-talks': typeof WritingTalksRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/applied-research': typeof AppliedResearchRoute
+  '/contact': typeof ContactRoute
+  '/research': typeof ResearchRoute
+  '/writing-talks': typeof WritingTalksRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/applied-research'
+    | '/contact'
+    | '/research'
+    | '/writing-talks'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/applied-research'
+    | '/contact'
+    | '/research'
+    | '/writing-talks'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/applied-research'
+    | '/contact'
+    | '/research'
+    | '/writing-talks'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  AppliedResearchRoute: typeof AppliedResearchRoute
+  ContactRoute: typeof ContactRoute
+  ResearchRoute: typeof ResearchRoute
+  WritingTalksRoute: typeof WritingTalksRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +117,51 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/applied-research': {
+      id: '/applied-research'
+      path: '/applied-research'
+      fullPath: '/applied-research'
+      preLoaderRoute: typeof AppliedResearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/research': {
+      id: '/research'
+      path: '/research'
+      fullPath: '/research'
+      preLoaderRoute: typeof ResearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/writing-talks': {
+      id: '/writing-talks'
+      path: '/writing-talks'
+      fullPath: '/writing-talks'
+      preLoaderRoute: typeof WritingTalksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  AppliedResearchRoute: AppliedResearchRoute,
+  ContactRoute: ContactRoute,
+  ResearchRoute: ResearchRoute,
+  WritingTalksRoute: WritingTalksRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

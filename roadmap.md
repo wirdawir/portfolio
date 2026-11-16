@@ -1,3 +1,3 @@
-- [ ] Build the academic home page and shared navigation and footer.
-- [ ] Add the five requested content pages with unique page metadata.
+- [x] Build the academic home page and shared navigation and footer.
+- [x] Add the five requested content pages with unique page metadata.
 - [ ] Verify the routes, desktop and mobile layout, and preview logs.
