@@ -1,13 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { EmptyAcademicPage } from "@/components/academic-site";
+import { AcademicSite } from "@/components/academic-site";
+
+const pageDescription =
+  "Five years of user research across fintech, edtech, retail and market research in Indonesia, by Wirda Wirdiyana.";
 
 export const Route = createFileRoute("/applied-research")({
   head: () => ({
     meta: [
       { title: "Applied Research | Wirda Wirdiyana" },
-      { name: "description", content: "Applied research by HCI researcher Wirda Wirdiyana." },
+      { name: "description", content: pageDescription },
       { property: "og:title", content: "Applied Research | Wirda Wirdiyana" },
-      { property: "og:description", content: "Applied research by HCI researcher Wirda Wirdiyana." },
+      { property: "og:description", content: pageDescription },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -16,5 +19,96 @@ export const Route = createFileRoute("/applied-research")({
 });
 
 function AppliedResearchPage() {
-  return <EmptyAcademicPage title="Applied Research" currentPage="/applied-research" />;
+  return (
+    <AcademicSite currentPage="/applied-research">
+      <h1>Applied Research</h1>
+      <p className="research-tagline">
+        Five years of user research in fintech, edtech, retail and market research in Indonesia.
+      </p>
+      <p>
+        Before moving into academic research, I led research that shaped product decisions upstream
+        of design: what to build, for whom, and in what order.
+      </p>
+
+      <section className="academic-section" aria-labelledby="how-i-work-heading">
+        <h2 id="how-i-work-heading">How I work</h2>
+        <div className="research-idea">
+          <h3>Starting from the decision.</h3>
+          <p>
+            I scope studies around the product decision they need to inform, aligning objectives with
+            stakeholders before choosing methods.
+          </p>
+        </div>
+        <div className="research-idea">
+          <h3>Matching methods to the question.</h3>
+          <p>
+            I combine in-depth interviews, focus groups, ethnography, usability testing and surveys,
+            and triangulate qualitative and quantitative data.
+          </p>
+        </div>
+        <div className="research-idea">
+          <h3>Building research capacity.</h3>
+          <p>
+            As Lead Product Researcher at KoinWorks, I led five studies and supervised six more run
+            by other researchers.
+          </p>
+        </div>
+        <div className="research-idea">
+          <h3>Leaving reusable outputs.</h3>
+          <p>
+            Personas, segmentation models and behavioural maps that teams kept using after the study
+            ended.
+          </p>
+        </div>
+      </section>
+
+      <section className="academic-section" aria-labelledby="selected-areas-heading">
+        <h2 id="selected-areas-heading">Selected areas of applied research</h2>
+        <div className="research-idea">
+          <h3>Repayment and financial behaviour (KoinWorks, 2022 to 2024).</h3>
+          <p>
+            Foundational research on how borrowers manage and repay loans, including a model of the
+            borrower&apos;s money trail, to inform automated repayment features.
+          </p>
+        </div>
+        <div className="research-idea">
+          <h3>Onboarding and learning platforms (Zenius Education, 2021 to 2022).</h3>
+          <p>
+            Evaluative and exploratory research for ZenPro, including onboarding usability testing
+            and concept testing for a cohort-based learning programme.
+          </p>
+        </div>
+        <div className="research-idea">
+          <h3>Membership and loyalty (Erajaya Group, 2020 to 2021).</h3>
+          <p>
+            A mixed-methods evaluation of a premium membership tier with low uptake, identifying
+            triggers, barriers and benefit priorities.
+          </p>
+        </div>
+        <div className="research-idea">
+          <h3>Segmentation and personas (Erajaya Group, 2020).</h3>
+          <p>
+            Persona research combining interviews and a survey to size four customer segments for
+            the Eraspace platform.
+          </p>
+        </div>
+        <div className="research-idea">
+          <h3>Market and consumer research (Kadence International, 2019 to 2020).</h3>
+          <p>Usage and attitude, concept evaluation and consumer journey studies for client brands.</p>
+        </div>
+        <div className="research-idea">
+          <h3>AI adoption and literacy (NitroCapt, 2025).</h3>
+          <p>
+            Stakeholder interviews on AI literacy and adoption barriers, informing an employee
+            learning and workflow integration roadmap.
+          </p>
+        </div>
+      </section>
+
+      <p className="research-writing-link">
+        This is not a public portfolio of case studies, because most of this work is confidential.
+        Detailed case studies are available <a href="/contact">on request</a>.
+      </p>
+    </AcademicSite>
+  );
 }
