@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { AcademicSite, ProfileLinkPlaceholder } from "@/components/academic-site";
 
 export const Route = createFileRoute("/")({
@@ -106,7 +106,7 @@ function Index() {
           </li>
         </ul>
         <p className="academic-section">
-          <a href="/writing-talks">View all writing and talks →</a>
+          <Link to="/writing-talks">View all writing and talks →</Link>
         </p>
       </section>
 
