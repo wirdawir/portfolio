@@ -89,6 +89,14 @@ export function Breadcrumb({ pageTitle }: { pageTitle: string }) {
   );
 }
 
+export function ProfilePortrait() {
+  return (
+    <div className="portrait-placeholder" role="img" aria-label="Portrait photo not provided">
+      Photo
+    </div>
+  );
+}
+
 export function EmptyAcademicPage({
   title,
   currentPage,

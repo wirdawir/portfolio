@@ -275,6 +275,44 @@
   margin-top: 1.25rem !important;
 }
 
+.about-copy h1 {
+  margin-bottom: 1rem;
+}
+
+.cv-list {
+  margin: 0;
+}
+
+.cv-row {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: 1rem;
+  padding-block: 0.55rem;
+  border-top: 1px solid var(--border);
+}
+
+.cv-row dd {
+  margin: 0;
+}
+
+.cv-date,
+.writing-details {
+  color: var(--muted-foreground);
+}
+
+.cv-date {
+  font-family: var(--font-interface);
+  font-size: 13px;
+}
+
+.writing-entry {
+  margin-bottom: 0.75rem !important;
+}
+
+.writing-details {
+  font-size: 0.9em;
+}
+
 .academic-intro {
   display: grid;
   grid-template-columns: 120px minmax(0, 1fr);
@@ -397,6 +435,11 @@
   .academic-intro {
     grid-template-columns: 96px minmax(0, 1fr);
     gap: 1rem;
+  }
+
+  .cv-row {
+    grid-template-columns: 6rem minmax(0, 1fr);
+    gap: 0.75rem;
   }
 
   .portrait-placeholder {

@@ -1,3 +1,5 @@
 - [x] Build the academic home page and shared navigation and footer.
 - [x] Add the five requested content pages with unique page metadata.
 - [x] Verify the routes, desktop and mobile layout, and preview logs.
+- [ ] Fill About, Writing & Talks, and Contact pages from the supplied notes.
+- [ ] Verify all updated pages, metadata, and responsive layout.

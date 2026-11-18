@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { AcademicSite, ProfileLinkPlaceholder } from "@/components/academic-site";
+import { AcademicSite, ProfileLinkPlaceholder, ProfilePortrait } from "@/components/academic-site";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -27,9 +27,7 @@ function Index() {
   return (
     <AcademicSite currentPage="/">
       <section className="academic-intro" aria-labelledby="home-title">
-        <div className="portrait-placeholder" role="img" aria-label="Portrait photo not provided">
-          Photo
-        </div>
+        <ProfilePortrait />
         <div className="intro-details">
           <h1 id="home-title">Wirda Wirdiyana (Yuda)</h1>
           <p className="academic-tagline">
