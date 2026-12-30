@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { AcademicSite, ProfileLinkPlaceholder } from "@/components/academic-site";
+import { AcademicSite } from "@/components/academic-site";
 
 const pageDescription =
   "Research on how technologies mediate reading, learning, work and everyday understanding, through philosophy of technology and qualitative HCI.";
@@ -7,9 +7,9 @@ const pageDescription =
 export const Route = createFileRoute("/research")({
   head: () => ({
     meta: [
-      { title: "Research | Wirda Wirdiyana" },
+      { title: "Academic Research | Wirda Wirdiyana" },
       { name: "description", content: pageDescription },
-      { property: "og:title", content: "Research | Wirda Wirdiyana" },
+      { property: "og:title", content: "Academic Research | Wirda Wirdiyana" },
       { property: "og:description", content: pageDescription },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/research")({
 function ResearchPage() {
   return (
     <AcademicSite currentPage="/research">
-      <h1>Research</h1>
+      <h1>Academic Research</h1>
       <p className="research-tagline">
         How technologies mediate the ways people read, learn, work and make sense of the world.
       </p>
@@ -98,22 +98,21 @@ function ResearchPage() {
 
       <section className="academic-section" aria-labelledby="writing-heading">
         <h2 id="writing-heading">Selected writing</h2>
-        <ul className="academic-list">
-          <li>
-            <ProfileLinkPlaceholder>
-              <em>Reading Through AI</em>
-            </ProfileLinkPlaceholder>{" "}
-            <span className="writing-venue">· MSc thesis, Uppsala University, 2026</span>
-          </li>
-          <li>
-            <ProfileLinkPlaceholder>
-              <em>[BA thesis title]</em>
-            </ProfileLinkPlaceholder>{" "}
-            <span className="writing-venue">· BA thesis, University of Indonesia, 2019</span>
-          </li>
-        </ul>
-        <p className="research-writing-link">
-          <a href="/writing-talks">View all writing and talks →</a>
+        <p className="writing-entry">
+          <em>Reading Through AI</em>
+          <span className="writing-details"> · Wirdiyana, W. · MSc thesis, Uppsala University · 2026</span>
+        </p>
+        <p className="writing-entry">
+          <em>[BA thesis title]</em>
+          <span className="writing-details"> · Wirdiyana, W. · BA thesis, University of Indonesia · 2019</span>
+        </p>
+      </section>
+
+      <section className="academic-section" aria-labelledby="in-preparation-heading">
+        <h2 id="in-preparation-heading">In preparation</h2>
+        <p className="writing-entry">
+          <em>[Working title]</em>
+          <span className="writing-details"> · Wirdiyana, W. and [supervisor] · Manuscript based on MSc thesis</span>
         </p>
       </section>
     </AcademicSite>

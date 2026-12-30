@@ -18,7 +18,6 @@ describe("App routing", () => {
   it.each([
     "/research",
     "/applied-research",
-    "/writing-talks",
     "/about",
     "/contact",
   ])("matches the requested academic page at %s", (path) => {

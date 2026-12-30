@@ -333,6 +333,12 @@
   margin-bottom: 0.5rem;
 }
 
+.intro-details .intro-role {
+  margin: 0 0 0.4rem;
+  font-size: 18px;
+  font-weight: 500;
+}
+
 .academic-tagline,
 .writing-venue {
   color: var(--muted-foreground);
@@ -359,6 +365,10 @@
 
 .academic-bio {
   margin-top: 1.6rem !important;
+}
+
+.academic-bio p:last-child {
+  margin-bottom: 0;
 }
 
 .academic-list {

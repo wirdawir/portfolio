@@ -7,9 +7,9 @@ const pageDescription =
 export const Route = createFileRoute("/applied-research")({
   head: () => ({
     meta: [
-      { title: "Applied Research | Wirda Wirdiyana" },
+      { title: "Industry Research | Wirda Wirdiyana" },
       { name: "description", content: pageDescription },
-      { property: "og:title", content: "Applied Research | Wirda Wirdiyana" },
+      { property: "og:title", content: "Industry Research | Wirda Wirdiyana" },
       { property: "og:description", content: pageDescription },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/applied-research")({
 function AppliedResearchPage() {
   return (
     <AcademicSite currentPage="/applied-research">
-      <h1>Applied Research</h1>
+      <h1>Industry Research</h1>
       <p className="research-tagline">
         Five years of user research in fintech, edtech, retail and market research in Indonesia.
       </p>

@@ -1,12 +1,10 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
-import portraitAsset from "@/assets/wirda-wirdiyana-portrait.jpg.asset.json";
 
 type AcademicPagePath =
   | "/"
   | "/research"
   | "/applied-research"
-  | "/writing-talks"
   | "/about"
   | "/contact";
 
@@ -32,21 +30,14 @@ export function AcademicSite({
             activeOptions={{ exact: true }}
             activeProps={{ "aria-current": "page" }}
           >
-            Research
+            Academic Research
           </Link>
           <Link
             to="/applied-research"
             activeOptions={{ exact: true }}
             activeProps={{ "aria-current": "page" }}
           >
-            Applied Research
-          </Link>
-          <Link
-            to="/writing-talks"
-            activeOptions={{ exact: true }}
-            activeProps={{ "aria-current": "page" }}
-          >
-            Writing &amp; Talks
+            Industry Research
           </Link>
           <Link to="/about" activeOptions={{ exact: true }} activeProps={{ "aria-current": "page" }}>
             About
@@ -94,7 +85,7 @@ export function ProfilePortrait() {
   return (
     <img
       className="portrait-photo"
-      src={portraitAsset.url}
+      src="/Portrait.jpeg"
       alt="Portrait of Wirda Wirdiyana"
       width={472}
       height={709}

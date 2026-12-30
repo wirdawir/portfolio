@@ -30,8 +30,9 @@ function Index() {
         <ProfilePortrait />
         <div className="intro-details">
           <h1 id="home-title">Wirda Wirdiyana (Yuda)</h1>
+          <h2 className="intro-role">Human-Computer Interaction Researcher</h2>
           <p className="academic-tagline">
-            HCI · Technological mediation · Generative AI · Qualitative methods
+            Human-Centred AI · Technological Mediation · Human-AI Interaction · Qualitative Research
           </p>
           <div className="profile-links" aria-label="Profile links">
             <a href="mailto:wirda.wir@gmail.com">Email</a>
@@ -47,72 +48,111 @@ function Index() {
         </div>
       </section>
 
-      <p className="academic-bio">
-        I am an HCI researcher with a background in philosophy of science and five years of industry
-        user research. I study <strong>how technologies mediate everyday practices</strong>, from
-        managing money to reading with generative AI. I hold an{" "}
-        <strong>MSc in Human-Computer Interaction from Uppsala University</strong>, where I was an
-        LPDP scholar, and I am <strong>seeking a PhD position</strong> in HCI, STS or related fields.
-      </p>
-
-      <section className="academic-section" aria-labelledby="research-heading">
-        <h2 id="research-heading">Current research</h2>
+      <section className="academic-bio" aria-label="Introduction">
         <p>
-          My MSc thesis, <em>Reading Through AI</em>, examines how Google NotebookLM mediates
-          university students' academic reading. Drawing on Ihde's postphenomenology and a reflexive
-          thematic analysis of interviews with ten students, I <strong>[main finding to add]</strong>.
+          I am an HCI researcher with a background in philosophy of science and over five years of
+          experience in UX and product research. I investigate how technologies mediate everyday
+          practices, shape human agency, and transform how people interact with the world.
         </p>
         <p>
-          I am now interested in how AI tools reshape human agency and autonomy in study and work,
-          and in bringing philosophical frameworks into conversation with empirical qualitative
-          research. Before academia, I led user research in fintech, edtech and retail in Indonesia,
-          and that work still shapes how I study technology in everyday life.
+          I hold an MSc in Human-Computer Interaction from Uppsala University, supported by the LPDP
+          scholarship. My work bridges philosophical perspectives on technology with empirical
+          research and practical experience in designing and evaluating digital products.
+        </p>
+        <p>
+          I am interested in doctoral research and collaborations in HCI, Human-AI Interaction,
+          Science and Technology Studies (STS), and related fields.
+        </p>
+      </section>
+
+      <section className="academic-section" aria-labelledby="research-heading">
+        <h2 id="research-heading">Current Research</h2>
+        <p>
+          My master&apos;s thesis, <em>Reading Through AI</em>, investigates how Google NotebookLM
+          mediates university students&apos; academic reading practices. Drawing on Don Ihde&apos;s
+          postphenomenology, I conducted qualitative interviews with ten university students and
+          analysed their experiences through reflexive thematic analysis.
+        </p>
+        <p>
+          The research explores how AI-supported reading shapes students&apos; engagement with
+          academic texts, their interpretation of information, and their relationship with knowledge.
+        </p>
+      </section>
+
+      <section className="academic-section" aria-labelledby="interests-heading">
+        <h2 id="interests-heading">Research Interests</h2>
+        <ul className="academic-list">
+          <li>Human-AI Interaction</li>
+          <li>AI-mediated knowledge practices</li>
+          <li>Human agency</li>
+        </ul>
+        <p>
+          I bring philosophical perspectives on technology into empirical HCI research to understand
+          how technologies transform people&apos;s experiences and everyday practices.
+        </p>
+      </section>
+
+      <section className="academic-section" aria-labelledby="applied-heading">
+        <h2 id="applied-heading">Applied Research</h2>
+        <p>
+          My industry research has spanned fintech, education, retail, and AI adoption, including
+          work with KoinWorks, Zenius, Erajaya, and NitroCapt.
+        </p>
+        <p>
+          <Link to="/applied-research">Explore my industry research →</Link>
         </p>
       </section>
 
       <section className="academic-section" aria-labelledby="news-heading">
-        <h2 id="news-heading">News</h2>
+        <h2 id="news-heading">News &amp; Academic Updates</h2>
         <ul className="academic-list">
           <li>
-            <strong>Aug 2026 · Uppsala University</strong>: Defended my MSc thesis, <em>Reading
-            Through AI</em>.
+            <strong>September 2026</strong> — Completed and defended my MSc thesis in Human-Computer
+            Interaction at Uppsala University.
           </li>
           <li>
-            <strong>2026</strong>: Preparing a manuscript based on the thesis with{" "}
-            <strong>[supervisor name]</strong>.
+            <strong>January 2026</strong> — Developing a manuscript based on my master&apos;s research on
+            AI-mediated academic reading practices.
           </li>
           <li>
-            <strong>Aug 2025 · NitroCapt</strong>: Research consultancy on AI literacy and adoption.
+            <strong>August 2025</strong> — Conducted organisational research on AI literacy and
+            adoption at NitroCapt, Sweden.
           </li>
         </ul>
       </section>
 
       <section className="academic-section" aria-labelledby="writing-heading">
-        <h2 id="writing-heading">Selected writing</h2>
+        <h2 id="writing-heading">Selected Writing</h2>
         <ul className="academic-list">
           <li>
             <ProfileLinkPlaceholder>
-              <em>Reading Through AI</em>
+              <em>Reading Through AI: How Google NotebookLM Mediates University Students'
+Academic Reading Practices</em>
             </ProfileLinkPlaceholder>{" "}
-            <span className="writing-venue">· MSc thesis, Uppsala University, 2026</span>
+            <span className="writing-venue">· MSSc thesis, Uppsala University, 2026</span>
           </li>
           <li>
             <ProfileLinkPlaceholder>
-              <em>[BA thesis title]</em>
+              <em>Interpretation of Digital Money Through the Hermeneutics of Paul Ricoeur.</em>
             </ProfileLinkPlaceholder>{" "}
             <span className="writing-venue">· BA thesis, University of Indonesia, 2019</span>
           </li>
         </ul>
         <p className="academic-section">
-          <Link to="/writing-talks">View all writing and talks →</Link>
+          <Link to="/research">View Academic Research →</Link>
         </p>
       </section>
 
       <section className="academic-section" aria-labelledby="contact-heading">
         <h2 id="contact-heading">Contact</h2>
         <p>
-          The best way to reach me is by email at <a href="mailto:wirda.wir@gmail.com">wirda.wir@gmail.com</a>.
-          I am happy to talk about PhD opportunities, research collaborations and qualitative HCI.
+          I welcome conversations about doctoral research opportunities, academic collaborations,
+          and projects related to Human-Computer Interaction, Human-AI Interaction, and qualitative
+          technology research.
+        </p>
+        <p>
+          For professional enquiries and collaborations, please reach me at{" "}
+          <a href="mailto:wirda.wir@gmail.com">wirda.wir@gmail.com</a>.
         </p>
       </section>
     </AcademicSite>
