@@ -320,16 +320,13 @@
   gap: 1.5rem;
 }
 
-.portrait-placeholder {
+.portrait-photo {
+  display: block;
   width: 120px;
-  height: 150px;
-  display: grid;
-  place-items: center;
+  height: 180px;
   border-radius: 4px;
   background: var(--secondary);
-  color: var(--muted-foreground);
-  font-family: var(--font-interface);
-  font-size: 13px;
+  object-fit: cover;
 }
 
 .intro-details h1 {
@@ -442,9 +439,9 @@
     gap: 0.75rem;
   }
 
-  .portrait-placeholder {
+  .portrait-photo {
     width: 96px;
-    height: 120px;
+    height: 144px;
   }
 }
 

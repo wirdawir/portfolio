@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
+import portraitAsset from "@/assets/wirda-wirdiyana-portrait.jpg.asset.json";
 
 type AcademicPagePath =
   | "/"
@@ -19,8 +20,8 @@ export function AcademicSite({
   return (
     <div className="academic-site">
       <header className="academic-header">
-        <Link className="academic-wordmark" to="/" aria-label="W. Wirdiyana, home">
-          W. Wirdiyana
+        <Link className="academic-wordmark" to="/" aria-label="Wirda Wirdiyana, home">
+          Wirda Wirdiyana
         </Link>
         <nav className="academic-nav" aria-label="Main navigation">
           <Link to="/" activeOptions={{ exact: true }} activeProps={{ "aria-current": "page" }}>
@@ -91,9 +92,14 @@ export function Breadcrumb({ pageTitle }: { pageTitle: string }) {
 
 export function ProfilePortrait() {
   return (
-    <div className="portrait-placeholder" role="img" aria-label="Portrait photo not provided">
-      Photo
-    </div>
+    <img
+      className="portrait-photo"
+      src={portraitAsset.url}
+      alt="Portrait of Wirda Wirdiyana"
+      width={472}
+      height={709}
+      fetchPriority="high"
+    />
   );
 }
 
